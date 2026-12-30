@@ -5,18 +5,18 @@
 - 源码（私有）：GitHub <https://github.com/zqan/mache-src>
 - 成品（公开）：GitHub <https://github.com/zqan/mache-release> ｜ Gitee <https://gitee.com/zqan/mache>
 
-## 最新版本：1.2.8
+## 最新版本：1.2.9
 
 | 文件 | 大小 | 说明 |
 | --- | --- | --- |
-| [`mache-1.2.8.exe`](https://github.com/zqan/mache-release/releases/download/mache-1.2.8/mache-1.2.8.exe) | 15,778,816 B | 主程序本体（自动更新只替换它） |
-| [`mache-1.2.8-portable.7z`](https://github.com/zqan/mache-release/releases/download/mache-1.2.8/mache-1.2.8-portable.7z) | 51,039,049 B | 完整便携包（主程序、sidecar/ffmpeg、Chrome/Firefox 扩展与说明），解压即用 |
-| [`mache-1.2.8-portable.7z.sha256`](https://github.com/zqan/mache-release/releases/download/mache-1.2.8/mache-1.2.8-portable.7z.sha256) | 91 B | 便携包 SHA-256 校验值 |
+| [`mache-1.2.9.exe`](https://github.com/zqan/mache-release/releases/download/mache-1.2.9/mache-1.2.9.exe) | 15,881,216 B | 主程序本体（自动更新只替换它） |
+| [`mache-1.2.9-portable.7z`](https://github.com/zqan/mache-release/releases/download/mache-1.2.9/mache-1.2.9-portable.7z) | 51,070,014 B | 完整便携包（主程序、sidecar/ffmpeg、Chrome/Firefox 扩展与说明），解压即用 |
+| [`mache-1.2.9-portable.7z.sha256`](https://github.com/zqan/mache-release/releases/download/mache-1.2.9/mache-1.2.9-portable.7z.sha256) | 89 B | 便携包 SHA-256 校验值 |
 
 校验值：
 
-- `mache-1.2.8.exe` SHA-256：`E13B853E1D57742A73E7BCDA8511CC525C3253BCE3A88E56D79049A61D84F51D`
-- `mache-1.2.8-portable.7z` SHA-256：`8d405f3c56418c9966c281aaa08bcb107ce8c928af48930a9bf26d6fc4523244`
+- `mache-1.2.9.exe` SHA-256：`1887964840810B2433158F793BA40D2F2FB917343A0F5B9C543B11AB969E8BFF`
+- `mache-1.2.9-portable.7z` SHA-256：`ee67349aa82ec7b5ef1cdfbff6a6982cf9522554f43ff0808978dce82ff60e49`
 
 仓库内 `成品/` 目录留档同一份三件产物。
 
