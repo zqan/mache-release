@@ -3,20 +3,22 @@
 猫抓嗅探 + 全自研 Rust 下载内核（HTTP / BT / 磁力 / HLS / DASH / FTP / FTPS / 直播录制 / DRM-CENC）下载器的公开成品仓库，只存可执行成品与校验值；**源码在私有仓库 [`zqan/mache-src`](https://github.com/zqan/mache-src) 维护，不在本仓库公开。**
 
 - 源码（私有）：GitHub <https://github.com/zqan/mache-src>
-- 成品（公开）：GitHub <https://github.com/zqan/mache-release> ｜ Gitee <https://gitee.com/zqan/mache>
+- 成品（公开）：GitHub <https://github.com/zqan/mache-release> ｜ Gitee 版本清单 <https://gitee.com/zqan/mache/raw/master/update.json>
 
 ## 最新版本：1.2.9
 
+> 1.2.9 于 2026-12-30 覆盖更新（版本号不变）：自动更新主通道改为 GitHub Releases，Gitee 仅保留 `update.json` 做版本对比与 ghproxy 代理直链。
+
 | 文件 | 大小 | 说明 |
 | --- | --- | --- |
-| [`mache-1.2.9.exe`](https://github.com/zqan/mache-release/releases/download/mache-1.2.9/mache-1.2.9.exe) | 15,881,216 B | 主程序本体（自动更新只替换它） |
-| [`mache-1.2.9-portable.7z`](https://github.com/zqan/mache-release/releases/download/mache-1.2.9/mache-1.2.9-portable.7z) | 51,070,014 B | 完整便携包（主程序、sidecar/ffmpeg、Chrome/Firefox 扩展与说明），解压即用 |
+| [`mache-1.2.9.exe`](https://github.com/zqan/mache-release/releases/download/mache-1.2.9/mache-1.2.9.exe) | 15,908,352 B | 主程序本体（自动更新只替换它） |
+| [`mache-1.2.9-portable.7z`](https://github.com/zqan/mache-release/releases/download/mache-1.2.9/mache-1.2.9-portable.7z) | 51,080,374 B | 完整便携包（主程序、sidecar/ffmpeg、Chrome/Firefox 扩展与说明），解压即用 |
 | [`mache-1.2.9-portable.7z.sha256`](https://github.com/zqan/mache-release/releases/download/mache-1.2.9/mache-1.2.9-portable.7z.sha256) | 89 B | 便携包 SHA-256 校验值 |
 
 校验值：
 
-- `mache-1.2.9.exe` SHA-256：`1887964840810B2433158F793BA40D2F2FB917343A0F5B9C543B11AB969E8BFF`
-- `mache-1.2.9-portable.7z` SHA-256：`ee67349aa82ec7b5ef1cdfbff6a6982cf9522554f43ff0808978dce82ff60e49`
+- `mache-1.2.9.exe` SHA-256：`A1A41C149325D7DCF2336B3E02CB40EF10F3A7492BB55013DD8E174759F69F2C`
+- `mache-1.2.9-portable.7z` SHA-256：`333e146a2fc41a6028dc4c75f312639420b954df85655c71de7b91d48911be13`
 
 仓库内 `成品/` 目录留档同一份三件产物。
 
