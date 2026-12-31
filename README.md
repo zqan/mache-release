@@ -3,11 +3,11 @@
 猫抓嗅探 + 全自研 Rust 下载内核（HTTP / BT / 磁力 / HLS / DASH / FTP / FTPS / 直播录制 / DRM-CENC）下载器的公开成品仓库，只存可执行成品与校验值；**源码在私有仓库 [`zqan/mache-src`](https://github.com/zqan/mache-src) 维护，不在本仓库公开。**
 
 - 源码（私有）：GitHub <https://github.com/zqan/mache-src>
-- 成品（公开）：GitHub <https://github.com/zqan/mache-release> ｜ Gitee 版本清单 <https://gitee.com/zqan/mache/raw/master/update.json>
+- 成品（公开）：GitHub <https://github.com/zqan/mache-release>
 
 ## 最新版本：1.2.9
 
-> 1.2.9 于 2026-12-30 覆盖更新（版本号不变）：自动更新主通道改为 GitHub Releases，Gitee 仅保留 `update.json` 做版本对比与 ghproxy 代理直链。
+> 1.2.9 于 2026-12-30 覆盖更新（版本号不变）：自动更新只走 GitHub Releases，下载优先 ghproxy 代理直链、失败回退 GitHub 原始直链。
 
 | 文件 | 大小 | 说明 |
 | --- | --- | --- |
