@@ -5,26 +5,26 @@
 - 源码（私有）：GitHub <https://github.com/zqan/mache-src>
 - 成品（公开）：GitHub <https://github.com/zqan/mache-release>
 
-## 最新版本：1.2.10
+## 最新版本：1.2.11
 
-> 1.2.10 于 2027-01-01 发布：自动更新只走 GitHub Releases（下载优先 ghproxy.io 代理直链、失败回退 GitHub 原始直链）；浏览器扩展下载接管补全无后缀下载地址识别，修复 GitHub `release-assets.githubusercontent.com` 等链接漏接管。
+> 1.2.11 于 2027-01-01 发布：文件类型列表外的文件类型不再拦截，未知扩展名仍可正常下载并自动落到兜底分类「其他」；带明确文件后缀的 JSON/XML 等数据响应不再被当成网页/接口拦截，继续拦截 HTML 登录页/错误页与 404/410。
 
 | 文件 | 大小 | 说明 |
 | --- | --- | --- |
-| [`mache-1.2.10.exe`](https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.10/mache-1.2.10.exe) | 15,887,872 B | 主程序本体（自动更新只替换它） |
-| [`mache-1.2.10-portable.7z`](https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.10/mache-1.2.10-portable.7z) | 51,070,159 B | 完整便携包（主程序、sidecar/ffmpeg、Chrome/Firefox 扩展与说明），解压即用 |
-| [`mache-1.2.10-portable.7z.sha256`](https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.10/mache-1.2.10-portable.7z.sha256) | 91 B | 便携包 SHA-256 校验值 |
+| [`mache-1.2.11.exe`](https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.11/mache-1.2.11.exe) | 15,892,992 B | 主程序本体（自动更新只替换它） |
+| [`mache-1.2.11-portable.7z`](https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.11/mache-1.2.11-portable.7z) | 51,072,682 B | 完整便携包（主程序、sidecar/ffmpeg、Chrome/Firefox 扩展与说明），解压即用 |
+| [`mache-1.2.11-portable.7z.sha256`](https://ghproxy.io/https://github.com/zqan/mache-release/releases/download/mache-1.2.11/mache-1.2.11-portable.7z.sha256) | 91 B | 便携包 SHA-256 校验值 |
 
 GitHub 原始直链：
 
-- <https://github.com/zqan/mache-release/releases/download/mache-1.2.10/mache-1.2.10.exe>
-- <https://github.com/zqan/mache-release/releases/download/mache-1.2.10/mache-1.2.10-portable.7z>
-- <https://github.com/zqan/mache-release/releases/download/mache-1.2.10/mache-1.2.10-portable.7z.sha256>
+- <https://github.com/zqan/mache-release/releases/download/mache-1.2.11/mache-1.2.11.exe>
+- <https://github.com/zqan/mache-release/releases/download/mache-1.2.11/mache-1.2.11-portable.7z>
+- <https://github.com/zqan/mache-release/releases/download/mache-1.2.11/mache-1.2.11-portable.7z.sha256>
 
 校验值：
 
-- `mache-1.2.10.exe` SHA-256：`a0368f1b76c5119e2a6b828192c01d89253ecb214b2c4b0faba2c18006b9a038`
-- `mache-1.2.10-portable.7z` SHA-256：`18626019e020f3a8b68fa2532f45d023ca9adb9d3a06a835fad82889b3627e9d`
+- `mache-1.2.11.exe` SHA-256：`7c268f9f53abf5f68f5c297ab394507d2617ea23394358bfe527a088bad5e084`
+- `mache-1.2.11-portable.7z` SHA-256：`5f3942da4032fbe830ddb4f92879162af2f8de7951e7ef12c4ae5ec10835be59`
 
 仓库内 `成品/` 目录留档同一份三件产物。
 
